@@ -1,3 +1,5 @@
+
+
 # Shape Up 塑造（中文版）
 
 ![from shapeless to shaped](/assets/cover_summary.jpg)
@@ -22,7 +24,7 @@
 - [第五章：风险和兔子洞](zh/1.4-chapter-05.md)
 - [第六章：写一个提案](zh/1.5-chapter-06.md)
 
-#### 第二部分：赌博
+#### 第二部分：投注
 
 - [第七章：投注，而不是积压](zh/2.1-chapter-07.md)
 - [第八章：投注桌](zh/2.2-chapter-08.md)
